@@ -6,13 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3BE594922FBB415A005DA55A /* LlamaSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 3BE594122FBB3F4F005DA55A /* LlamaSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3BE593FB2FBB3F4E005DA55A /* UAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3BE594A02FBB5000005DA55A /* Exceptions for "UAI" folder in "UAI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3BE593FA2FBB3F4E005DA55A /* UAI */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		3BE593FD2FBB3F4E005DA55A /* UAI */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3BE594A02FBB5000005DA55A /* Exceptions for "UAI" folder in "UAI" target */,
+			);
 			path = UAI;
 			sourceTree = "<group>";
 		};
@@ -23,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3BE594922FBB415A005DA55A /* LlamaSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +83,7 @@
 			);
 			name = UAI;
 			packageProductDependencies = (
+				3BE594122FBB3F4F005DA55A /* LlamaSwift */,
 			);
 			productName = UAI;
 			productReference = 3BE593FB2FBB3F4E005DA55A /* UAI.app */;
@@ -94,6 +113,9 @@
 			);
 			mainGroup = 3BE593F22FBB3F4E005DA55A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3BE594102FBB3F4F005DA55A /* XCRemoteSwiftPackageReference "llama" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3BE593FC2FBB3F4E005DA55A /* Products */;
 			projectDirPath = "";
@@ -250,9 +272,16 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = ZGPPF9K4RA;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = UAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MyAI;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "My AI uses the camera to attach photos for on-device analysis.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "My AI needs access to your photo library to attach images for on-device analysis.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -263,7 +292,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.pa-legg.UAI";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pa-legg.MyAI";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -281,9 +310,16 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = ZGPPF9K4RA;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = UAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MyAI;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "My AI uses the camera to attach photos for on-device analysis.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "My AI needs access to your photo library to attach images for on-device analysis.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -294,7 +330,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.pa-legg.UAI";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pa-legg.MyAI-PrivateLLM";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -328,6 +364,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3BE594102FBB3F4F005DA55A /* XCRemoteSwiftPackageReference "llama" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mattt/llama.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.9209.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3BE594122FBB3F4F005DA55A /* LlamaSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3BE594102FBB3F4F005DA55A /* XCRemoteSwiftPackageReference "llama" */;
+			productName = LlamaSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3BE593F32FBB3F4E005DA55A /* Project object */;
 }
